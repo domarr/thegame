@@ -5,12 +5,9 @@ func _ready() -> void:
 	pass # Replace with function body.
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
 
 func off():
 	visible = false
 
-func _on_player_speed(speed) -> void:
+func _on_player_speed_to_display(speed) -> void:
 	text=str(speed)

@@ -143,7 +143,7 @@ script = ExtResource("14_fpun6")
 
 [connection signal="reset" from="level/player" to="level/player" method="_on_reset"]
 [connection signal="reset" from="level/player" to="ui/time" method="_on_player_reset"]
-[connection signal="speed" from="level/player" to="ui/speed" method="_on_player_speed"]
+[connection signal="speed_to_display" from="level/player" to="ui/speed" method="_on_player_speed_to_display"]
 [connection signal="body_entered" from="level/wincon/StaticBody2D" to="level/wincon" method="_on_static_body_2d_body_entered"]
 [connection signal="champ" from="champ select" to="champ select" method="_on_champ"]
 
