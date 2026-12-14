@@ -56,7 +56,7 @@ position = Vector2(9.645752, -3.0302124)
 shape = SubResource("RectangleShape2D_igmy8")
 
 [node name="plat9" type="Sprite2D" parent="level/plats" unique_id=2108912234]
-position = Vector2(1755.5691, 532.6439)
+position = Vector2(1756.5537, 712.19806)
 scale = Vector2(0.305, 0.372)
 texture = ExtResource("3_que50")
 
@@ -79,7 +79,7 @@ scale = Vector2(1.0000001, 1.0000001)
 shape = SubResource("RectangleShape2D_igmy8")
 
 [node name="plat4" type="Sprite2D" parent="level/plats" unique_id=232783771]
-position = Vector2(976.73834, -4.0123825)
+position = Vector2(3062.1533, 1194.6873)
 scale = Vector2(0.305, 0.372)
 texture = ExtResource("3_que50")
 
@@ -90,7 +90,7 @@ position = Vector2(9.645752, -3.0302124)
 shape = SubResource("RectangleShape2D_igmy8")
 
 [node name="plat5" type="Sprite2D" parent="level/plats" unique_id=1721478823]
-position = Vector2(3219.6917, 153.47366)
+position = Vector2(2433.969, 1180.6438)
 scale = Vector2(0.305, 0.372)
 texture = ExtResource("3_que50")
 
@@ -156,7 +156,7 @@ texture = ExtResource("6_g2hoc")
 
 [node name="wincon" type="Sprite2D" parent="level" unique_id=930504544]
 z_index = -1
-position = Vector2(2301.0461, 376.161)
+position = Vector2(2838.6462, 1065.2881)
 texture = ExtResource("7_fldb1")
 script = ExtResource("8_guvtl")
 

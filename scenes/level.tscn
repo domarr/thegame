@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://dej22wyx51tvm" path="res://scripts/wincon.gd" id="6_olg7q"]
 [ext_resource type="PackedScene" uid="uid://ba1jmnaiae1r2" path="res://scenes/winscreen.tscn" id="7_klq6b"]
 [ext_resource type="Script" uid="uid://beevqwbeqdbyj" path="res://scripts/winscreen.gd" id="10_olg7q"]
+[ext_resource type="Script" uid="uid://c5a7olnya2oc7" path="res://scenes/champsel_cam.gd" id="10_wc255"]
 [ext_resource type="Script" uid="uid://b3rqn616o272p" path="res://scripts/winscreen_camera.gd" id="11_t1rx8"]
 [ext_resource type="Script" uid="uid://ci8muvrscf8ic" path="res://scripts/time_text.gd" id="14_fpun6"]
 
@@ -62,8 +63,8 @@ position = Vector2(9.645752, -3.0302124)
 shape = SubResource("RectangleShape2D_j2fne")
 
 [node name="plat3" type="Sprite2D" parent="level/plats" unique_id=276856688]
-position = Vector2(2297, 60)
-scale = Vector2(3.4699998, 0.372)
+position = Vector2(1151.0153, -104.32196)
+scale = Vector2(1.08, 0.372)
 texture = ExtResource("2_w8frs")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="level/plats/plat3" unique_id=241290830]
@@ -95,7 +96,7 @@ texture = ExtResource("4_mx8sn")
 
 [node name="wincon" type="Sprite2D" parent="level" unique_id=1224424505]
 z_index = -1
-position = Vector2(3817.354, -51.15789)
+position = Vector2(2408.3691, -283.8762)
 texture = ExtResource("5_8c41q")
 script = ExtResource("6_olg7q")
 
@@ -107,6 +108,22 @@ scale = Vector2(1.0000002, 1.0000006)
 shape = SubResource("RectangleShape2D_78bon")
 
 [node name="champ select" parent="." unique_id=892263882 instance=ExtResource("6_2r41h")]
+offset_left = -1720.0
+offset_right = -1720.0
+
+[node name="champ select bg" parent="champ select/CanvasLayer" parent_id_path=PackedInt32Array(892263882, 1422256664) index="0" unique_id=2085990667]
+position = Vector2(-1139, 330)
+
+[node name="champsel cam" type="Camera2D" parent="champ select/CanvasLayer/champ select bg" index="0" unique_id=2137673432]
+script = ExtResource("10_wc255")
+
+[node name="dash guy button" parent="champ select/CanvasLayer" parent_id_path=PackedInt32Array(892263882, 1422256664) index="1" unique_id=926909839]
+offset_left = -1332.0
+offset_right = -1201.0
+
+[node name="grapple guy button" parent="champ select/CanvasLayer" parent_id_path=PackedInt32Array(892263882, 1422256664) index="2" unique_id=273321530]
+offset_left = -1119.0
+offset_right = -988.0
 
 [node name="ui" parent="." unique_id=1216719531 instance=ExtResource("5_ppgk2")]
 

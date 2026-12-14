@@ -36,7 +36,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_mhf8t")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=308279830]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1422256664]
 
 [node name="champ select bg" type="Sprite2D" parent="CanvasLayer" unique_id=2085990667]
 position = Vector2(581, 330)
