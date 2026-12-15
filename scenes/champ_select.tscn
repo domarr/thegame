@@ -1,31 +1,8 @@
 [gd_scene format=3 uid="uid://b7k64w2ekdb23"]
 
-[ext_resource type="Script" uid="uid://ct4eyilalqpbp" path="res://scripts/champselect.gd" id="1_mhf8t"]
 [ext_resource type="Texture2D" uid="uid://0ewwb71dmf1f" path="res://assests/thtgrsdvdaghsweagxdf.png" id="3_4f6xf"]
-[ext_resource type="Script" uid="uid://21i0o87425sh" path="res://scripts/champ_select_bg.gd" id="3_osh8o"]
+[ext_resource type="Script" uid="uid://dq8axsetntw30" path="res://scripts/dash_guy_button.gd" id="3_osh8o"]
 [ext_resource type="Script" uid="uid://hegcjfwopjue" path="res://scripts/grapple_guy_button.gd" id="5_1o8iu"]
-
-[sub_resource type="GDScript" id="GDScript_osh8o"]
-script/source = "extends Button
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	if Globals.champsel:
-		visible = true
-	else:
-		visible = false
-
-
-func _on_pressed() -> void:
-	Globals.canmove=true
-	Globals.champsel = false
-	Globals.champ = \"dash\"
-"
 
 [node name="champ select" type="Control" unique_id=892263882]
 layout_mode = 3
@@ -34,31 +11,26 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_mhf8t")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1422256664]
-
-[node name="champ select bg" type="Sprite2D" parent="CanvasLayer" unique_id=2085990667]
+[node name="champ select bg" type="Sprite2D" parent="." unique_id=2085990667]
 position = Vector2(581, 330)
 texture = ExtResource("3_4f6xf")
-script = ExtResource("3_osh8o")
 
-[node name="dash guy button" type="Button" parent="CanvasLayer" unique_id=926909839]
-offset_left = 388.0
-offset_top = 140.0
-offset_right = 519.0
-offset_bottom = 248.0
-text = "dash guy"
-script = SubResource("GDScript_osh8o")
-
-[node name="grapple guy button" type="Button" parent="CanvasLayer" unique_id=273321530]
-offset_left = 601.0
-offset_top = 150.0
-offset_right = 732.0
-offset_bottom = 258.0
+[node name="grapple guy button" type="Button" parent="champ select bg" unique_id=273321530]
+offset_left = 20.0
+offset_top = -180.0
+offset_right = 151.0
+offset_bottom = -72.0
 text = "grapple guy"
 script = ExtResource("5_1o8iu")
 
-[connection signal="champ" from="." to="CanvasLayer/dash guy button" method="_on_champ_select_champ"]
-[connection signal="pressed" from="CanvasLayer/dash guy button" to="CanvasLayer/dash guy button" method="_on_pressed"]
-[connection signal="pressed" from="CanvasLayer/grapple guy button" to="CanvasLayer/grapple guy button" method="_on_pressed"]
+[node name="dash guy button" type="Button" parent="champ select bg" unique_id=926909839]
+offset_left = -193.0
+offset_top = -190.0
+offset_right = -62.0
+offset_bottom = -82.0
+text = "dash guy"
+script = ExtResource("3_osh8o")
+
+[connection signal="pressed" from="champ select bg/grapple guy button" to="champ select bg/grapple guy button" method="_on_pressed"]
+[connection signal="pressed" from="champ select bg/dash guy button" to="champ select bg/dash guy button" method="_on_pressed"]
