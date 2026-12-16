@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://jryqsodtdvp7"]
+
+[ext_resource type="Script" uid="uid://bp4sxb2j1he38" path="res://scripts/level1_button.gd" id="1_3ep8a"]
+
+[node name="Control" type="Control" unique_id=846666574]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=441123307]
+layout_mode = 0
+offset_right = 1148.0
+offset_bottom = 656.0
+color = Color(0.20784314, 0.22745098, 0.4745098, 1)
+
+[node name="Button" type="Button" parent="ColorRect" unique_id=170807078]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 91.0
+offset_right = 188.0
+offset_bottom = 169.0
+text = "1"
+script = ExtResource("1_3ep8a")
+
+[node name="Button2" type="Button" parent="ColorRect" unique_id=256019611]
+layout_mode = 0
+offset_left = 229.0
+offset_top = 93.0
+offset_right = 329.0
+offset_bottom = 171.0
+text = "2"
+
+[node name="Button3" type="Button" parent="ColorRect" unique_id=1537256352]
+layout_mode = 0
+offset_left = 375.0
+offset_top = 96.0
+offset_right = 475.0
+offset_bottom = 174.0
+text = "3"
+
+[node name="Label" type="Label" parent="ColorRect" unique_id=958577708]
+layout_mode = 0
+offset_left = 523.0
+offset_top = 12.0
+offset_right = 603.0
+offset_bottom = 47.0
+text = "DEVLAND"
+
+[connection signal="pressed" from="ColorRect/Button" to="ColorRect/Button" method="_on_pressed"]
