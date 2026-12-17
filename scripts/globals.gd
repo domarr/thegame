@@ -7,7 +7,7 @@ var min_jump_velocity: float = -200.0
 var air_accel = 10
 var champ = "nada"
 var champsel = true # there HAS to be a better to do this
-var levelsel = true # doubling down idc
+var levelsel = false # doubling down idc
 var timer: Timer
 var time = 0
 var level: int
