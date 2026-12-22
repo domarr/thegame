@@ -2,6 +2,7 @@ extends Sprite2D
 
 func show_win_screen() -> void:
 	eval()
+	print("show win screen called")
 	visible = true
 
 func eval() -> void:

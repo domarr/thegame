@@ -13,7 +13,6 @@
 [ext_resource type="PackedScene" uid="uid://ba1jmnaiae1r2" path="res://scenes/winscreen.tscn" id="7_klq6b"]
 [ext_resource type="Script" uid="uid://c5a7olnya2oc7" path="res://scripts/champsel_cam.gd" id="10_wc255"]
 [ext_resource type="Script" uid="uid://beevqwbeqdbyj" path="res://scripts/winscreen.gd" id="13_64w2a"]
-[ext_resource type="Script" uid="uid://b3rqn616o272p" path="res://scripts/winscreen_camera.gd" id="14_fpun6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j2fne"]
 size = Vector2(1023.3728, 163.63647)
@@ -129,20 +128,22 @@ script = ExtResource("10_wc255")
 
 [node name="ui" parent="." unique_id=1216719531 instance=ExtResource("5_ppgk2")]
 
-[node name="winscreen" parent="." unique_id=1444745836 instance=ExtResource("7_klq6b")]
+[node name="jhkjhk" parent="." unique_id=1444745836 instance=ExtResource("7_klq6b")]
 offset_left = 378.0
 offset_top = 16.0
 offset_right = 378.0
 offset_bottom = 16.0
 
-[node name="winscreen" parent="winscreen/CanvasLayer" parent_id_path=PackedInt32Array(1444745836, 1849151367) index="0" unique_id=872120254]
+[node name="CanvasLayer" parent="jhkjhk" index="0" unique_id=1849151367]
+follow_viewport_enabled = true
+
+[node name="winscreen" parent="jhkjhk/CanvasLayer" index="0" unique_id=872120254]
 position = Vector2(-22, 1732)
 script = ExtResource("13_64w2a")
 
-[node name="winscreencamera" type="Camera2D" parent="winscreen/CanvasLayer/winscreen" index="0" unique_id=1069482432]
-script = ExtResource("14_fpun6")
+[node name="winscreencamera2" type="Camera2D" parent="jhkjhk/CanvasLayer/winscreen" index="0" unique_id=1069482432]
 
-[node name="Label" type="Label" parent="winscreen" unique_id=1271904995]
+[node name="Label" type="Label" parent="jhkjhk" unique_id=1271904995]
 layout_mode = 0
 offset_left = -341.20068
 offset_top = 1672.9495
@@ -158,4 +159,4 @@ text = "right spot"
 [editable path="level/player"]
 [editable path="champ select"]
 [editable path="ui"]
-[editable path="winscreen"]
+[editable path="jhkjhk"]
