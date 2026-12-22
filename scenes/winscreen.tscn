@@ -14,3 +14,5 @@ grow_vertical = 2
 
 [node name="winscreen" type="Sprite2D" parent="CanvasLayer" unique_id=872120254]
 texture = ExtResource("1_47rfs")
+
+[node name="winscreencamera" type="Camera2D" parent="CanvasLayer/winscreen" unique_id=789134131]

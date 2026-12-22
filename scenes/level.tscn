@@ -11,10 +11,8 @@
 [ext_resource type="PackedScene" uid="uid://b7k64w2ekdb23" path="res://scenes/champ_select.tscn" id="6_2r41h"]
 [ext_resource type="Script" uid="uid://dej22wyx51tvm" path="res://scripts/wincon.gd" id="6_olg7q"]
 [ext_resource type="PackedScene" uid="uid://ba1jmnaiae1r2" path="res://scenes/winscreen.tscn" id="7_klq6b"]
-[ext_resource type="Script" uid="uid://beevqwbeqdbyj" path="res://scripts/winscreen.gd" id="10_olg7q"]
 [ext_resource type="Script" uid="uid://c5a7olnya2oc7" path="res://scripts/champsel_cam.gd" id="10_wc255"]
-[ext_resource type="Script" uid="uid://b3rqn616o272p" path="res://scripts/winscreen_camera.gd" id="11_t1rx8"]
-[ext_resource type="Script" uid="uid://ci8muvrscf8ic" path="res://scripts/time_text.gd" id="14_fpun6"]
+[ext_resource type="Script" uid="uid://beevqwbeqdbyj" path="res://scripts/winscreen.gd" id="13_64w2a"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j2fne"]
 size = Vector2(1023.3728, 163.63647)
@@ -130,36 +128,28 @@ script = ExtResource("10_wc255")
 
 [node name="ui" parent="." unique_id=1216719531 instance=ExtResource("5_ppgk2")]
 
-[node name="winscreen" parent="." unique_id=1444745836 instance=ExtResource("7_klq6b")]
+[node name="jhkjhk" parent="." unique_id=1444745836 instance=ExtResource("7_klq6b")]
 offset_left = 378.0
 offset_top = 16.0
 offset_right = 378.0
 offset_bottom = 16.0
-script = ExtResource("6_olg7q")
 
-[node name="CanvasLayer" parent="winscreen" index="0" unique_id=756733090]
+[node name="CanvasLayer" parent="jhkjhk" index="0" unique_id=1849151367]
 follow_viewport_enabled = true
 
-[node name="winscreen" parent="winscreen/CanvasLayer" index="0" unique_id=872120254]
-position = Vector2(-392, 1689)
-scale = Vector2(1.0364584, 1)
-script = ExtResource("10_olg7q")
+[node name="winscreen" parent="jhkjhk/CanvasLayer" index="0" unique_id=872120254]
+position = Vector2(-22, 1732)
+script = ExtResource("13_64w2a")
 
-[node name="winscreen camera" type="Camera2D" parent="winscreen/CanvasLayer/winscreen" index="0" unique_id=2109582007]
-enabled = false
-script = ExtResource("11_t1rx8")
+[node name="winscreencamera2" type="Camera2D" parent="jhkjhk/CanvasLayer/winscreen" index="0" unique_id=1069482432]
 
-[node name="time text" type="Label" parent="winscreen/CanvasLayer/winscreen/winscreen camera" unique_id=1856140823]
-offset_left = -172.70349
-offset_top = -31.0
-offset_right = -41.70349
-offset_bottom = 16.0
-theme_override_colors/font_color = Color(0.4140165, 0.038294714, 0.15903091, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 33
-text = "test test"
-script = ExtResource("14_fpun6")
+[node name="Label" type="Label" parent="jhkjhk" unique_id=1271904995]
+layout_mode = 0
+offset_left = -341.20068
+offset_top = 1672.9495
+offset_right = -301.20068
+offset_bottom = 1695.9495
+text = "right spot"
 
 [connection signal="reset" from="level/player" to="level/player" method="_on_reset"]
 [connection signal="reset" from="level/player" to="ui/time" method="_on_player_reset"]
@@ -169,4 +159,4 @@ script = ExtResource("14_fpun6")
 [editable path="level/player"]
 [editable path="champ select"]
 [editable path="ui"]
-[editable path="winscreen"]
+[editable path="jhkjhk"]
